@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Password Strength Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page">
+
+        <div class="analyzer-card">
+
+            <!-- Header -->
+            <div class="header">
+                <h1>🔐 Password Strength Analyzer</h1>
+                <p>Secure Your Digital Life</p>
+                <div class="header-line"></div>
+            </div>
+
+
+            <div class="main-content">
+
+                <!-- Left Section -->
+                <div class="left-section">
+
+                    <!-- Password Input -->
+                    <div class="password-container">
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="off"
+                        >
+
+                        <button
+                            id="togglePassword"
+                            type="button"
+                        >
+                            👁
+                        </button>
+
+                    </div>
+
+
+                    <!-- Strength Bar -->
+                    <div class="strength-row">
+
+                        <div class="strength-bar">
+                            <div id="strengthProgress"></div>
+                        </div>
+
+                        <span id="percentage">0%</span>
+
+                    </div>
+
+
+                    <!-- Copy Button -->
+                    <button
+                        id="copyPassword"
+                        class="copy-button"
+                        type="button"
+                    >
+                        📋 Copy Password
+                    </button>
+
+
+                    <!-- Security Analysis -->
+                    <div class="security-box">
+
+                        <div class="analysis-header">
+
+                            <h3>Security Analysis</h3>
+
+                            <p>
+                                Crack Time:
+                                <span id="crackTime">—</span>
+                            </p>
+
+                        </div>
+
+
+                        <div class="analysis-content">
+
+                            <div>
+
+                                <p id="securityMessage">
+                                    Enter a password to analyze its security.
+                                </p>
+
+                                <small id="strengthText">
+                                    Start typing to check password strength.
+                                </small>
+
+                            </div>
+
+                            <span class="security-icon">😎</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Right Section -->
+                <div class="requirements">
+
+                    <div id="lengthCheck" class="requirement invalid">
+                        <span class="check-icon">●</span>
+                        <div>
+                            <strong>8+ Characters</strong>
+                            <small>Use at least 8 characters</small>
+                        </div>
+                    </div>
+
+                    <div id="uppercaseCheck" class="requirement invalid">
+                        <span class="check-icon">●</span>
+                        <div>
+                            <strong>Uppercase</strong>
+                            <small>Add at least one capital letter</small>
+                        </div>
+                    </div>
+
+                    <div id="lowercaseCheck" class="requirement invalid">
+                        <span class="check-icon">●</span>
+                        <div>
+                            <strong>Lowercase</strong>
+                            <small>Add at least one small letter</small>
+                        </div>
+                    </div>
+
+                    <div id="numberCheck" class="requirement invalid">
+                        <span class="check-icon">●</span>
+                        <div>
+                            <strong>Numbers</strong>
+                            <small>Add at least one number</small>
+                        </div>
+                    </div>
+
+                    <div id="symbolCheck" class="requirement invalid">
+                        <span class="check-icon">●</span>
+                        <div>
+                            <strong>Symbols</strong>
+                            <small>Add symbols like @, #, $, !</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        Stay safe. Use strong passwords! 🔒
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
