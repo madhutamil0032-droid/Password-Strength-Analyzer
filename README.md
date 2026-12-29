@@ -68,19 +68,17 @@ Each satisfied condition contributes 20% to the total score.
 | CSS3 | Styling and responsive interface |
 | JavaScript | Password analysis and interactive functionality |
 
-## 📸 Screenshots
 
-Add your actual application screenshots to the `screenshots` folder.
+## 📸 Screenshots
 
 ### Application Interface
 
-![Application Interface](screenshots/analyzer-preview.png)
+![Password Strength Analyzer Interface](<Screenshot (333).png>)
 
 ### Password Strength Analysis
 
-![Password Strength Analysis](screenshots/strength-analysis.png)
+![Password Strength Analysis](<Screenshot 2026-12-29 184641.png>)
 
-*Screenshots will appear after adding the corresponding image files to the repository.*
 
 ## ⚙️ Installation and Setup
 
