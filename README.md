@@ -74,7 +74,7 @@ Add your actual application screenshots to the `screenshots` folder.
 
 ### Application Interface
 
-![Password Strength Analyzer Interface](screenshots/analyzer-preview.png)
+![Application Interface](screenshots/analyzer-preview.png)
 
 ### Password Strength Analysis
 
